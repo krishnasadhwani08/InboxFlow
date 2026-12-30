@@ -1,10 +1,10 @@
-# <img src="https://img.shields.io/badge/AI-MailPilot-blueviolet?style=for-the-badge" /> MailPilot
+# <img src="https://img.shields.io/badge/AI-InboxFlow-blueviolet?style=for-the-badge" /> InboxFlow
 
 ### AI-Powered Email & Task Management Assistant
 
 Turn your inbox into an organized task list with the power of AI.
 
-MailPilot is an intelligent email management assistant built using **Python, LangChain, and Google Gemini**. It integrates with Gmail to fetch emails, generate meaningful summaries, identify important information, and extract actionable tasks.
+InboxFlow is an intelligent email management assistant built using **Python, LangChain, and Google Gemini**. It integrates with Gmail to fetch emails, generate meaningful summaries, identify important information, and extract actionable tasks.
 
 The goal is to reduce the time spent reading and organizing emails by transforming unstructured email content into useful, structured information.
 
@@ -83,7 +83,7 @@ The goal is to reduce the time spent reading and organizing emails by transformi
 ## Project Structure
 
 ```text
-MailPilot/
+InboxFlow/
 │
 ├── main.py              # Main application entry point
 ├── credentials.json     # Gmail OAuth credentials (not committed)
@@ -101,8 +101,8 @@ MailPilot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MailPilot.git
-cd MailPilot
+git clone https://github.com/YOUR_USERNAME/InboxFlow.git
+cd InboxFlow
 ```
 
 ### 2. Create a virtual environment
@@ -177,9 +177,9 @@ Never expose API keys or OAuth credentials publicly.
 
 ## Objective
 
-The objective of MailPilot is to explore the practical application of **Large Language Models (LLMs), LangChain, and Agentic AI** in everyday productivity.
+The objective of InboxFlow is to explore the practical application of **Large Language Models (LLMs), LangChain, and Agentic AI** in everyday productivity.
 
-By combining email understanding with intelligent task extraction and scheduling, MailPilot aims to transform a traditional inbox into a smart productivity assistant.
+By combining email understanding with intelligent task extraction and scheduling, InboxFlow aims to transform a traditional inbox into a smart productivity assistant.
 
 ---
 
@@ -193,4 +193,4 @@ Developed as a hands-on learning project to explore LangChain, LLM integration, 
 
  If you find this project interesting, consider giving it a star!
 
-*MailPilot — Your inbox, intelligently organized.*
+*InboxFlow — Your inbox, intelligently organized.*
